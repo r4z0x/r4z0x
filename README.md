@@ -105,6 +105,8 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 <h2 align="center">🚀 Featured Projects</h2>
 
+<p align="center"><img src="assets/profile-projects.gif" alt="Animated space rocket carrying the PROJECTS flag" width="100%" /></p>
+
 <div align="center">
 <table align="center" width="100%">
   <tr>
@@ -133,6 +135,8 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 ---
 
 <h2 align="center">🏊 Competitive Swimming</h2>
+
+<p align="center"><img src="assets/profile-swimming.gif" alt="Animated swimmer training in a pool lane" width="100%" /></p>
 
 <p align="center">
   Competitive swimmer and <b>Candidate for Master of Sport (CMS)</b> in Russia.<br/>
