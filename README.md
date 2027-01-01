@@ -105,24 +105,28 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 <h2 align="center">🚀 Featured Projects</h2>
 
-<table>
+<div align="center">
+<table align="center" width="100%">
   <tr>
-    <td align="center" width="50%" valign="top">
+    <td align="center" width="50%" valign="middle">
       <h3><a href="https://github.com/r4z0x/ORVEXA">ORVEXA</a></h3>
-      Astronaut health monitoring desktop prototype.<br/>
-      Informed by publicly available NASA research.
+      Astronaut health monitoring prototype.<br/>
+      Desktop app inspired by space research.<br/>
+      Informed by NASA research.
       <br/><br/>
       <a href="https://github.com/r4z0x/ORVEXA">View project</a>
     </td>
-    <td align="center" width="50%" valign="top">
+    <td align="center" width="50%" valign="middle">
       <h3><a href="https://github.com/kurma-cmd/Hack-the-cure">VEGAFIT</a></h3>
-      Plant-based sports nutrition and budget-aware meal planning.<br/>
-      Co-developed for HackTheCure 2026 with <a href="https://github.com/kurma-cmd">Kurmet Meiram</a>.
+      Plant-based sports nutrition planner.<br/>
+      Built for HackTheCure 2026.<br/>
+      Co-developed with <a href="https://github.com/kurma-cmd">Kurmet Meiram</a>.
       <br/><br/>
       <a href="https://github.com/kurma-cmd/Hack-the-cure">View project</a> &nbsp; • &nbsp; <a href="https://www.youtube.com/watch?v=ZR57tdVeWpI">Watch demo</a>
     </td>
   </tr>
 </table>
+</div>
 
 ---
 
