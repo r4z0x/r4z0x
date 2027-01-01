@@ -52,17 +52,11 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 <div align="center">
 
-<a href="https://code.visualstudio.com/">
-<img src="https://skillicons.dev/icons?i=vscode" width="55" alt="Visual Studio Code" />
-</a>
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="55" alt="Visual Studio Code" /></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://github.com/">
-<img src="https://skillicons.dev/icons?i=github" width="55" alt="GitHub" />
-</a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="55" alt="GitHub" /></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://git-scm.com/">
-<img src="https://skillicons.dev/icons?i=git" width="55" alt="Git" />
-</a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="55" alt="Git" /></a>
 
 <br/><br/>
 
@@ -132,21 +126,13 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 <h2 align="center">🌐 Find Me Here</h2>
 
 <p align="center">
-  <a href="https://www.instagram.com/temadav09?exln=ZTJ6MGRrMm1meGM2&utm_source=qr">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="45" height="45" alt="Instagram" />
-  </a>
+  <a href="https://www.instagram.com/temadav09?exln=ZTJ6MGRrMm1meGM2&utm_source=qr"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="45" height="45" alt="Instagram" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://t.me/r4zgxn">
-    <img src="https://cdn.simpleicons.org/telegram/26A5E4" width="45" height="45" alt="Telegram" />
-  </a>
+  <a href="https://t.me/r4zgxn"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="45" height="45" alt="Telegram" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://discord.com/users/815524167444463616">
-    <img src="https://cdn.simpleicons.org/discord/5865F2" width="45" height="45" alt="Discord" />
-  </a>
+  <a href="https://discord.com/users/815524167444463616"><img src="https://cdn.simpleicons.org/discord/5865F2" width="45" height="45" alt="Discord" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:artem.msoft@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="45" height="45" alt="Email" />
-  </a>
+  <a href="mailto:artem.msoft@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="45" height="45" alt="Email" /></a>
 </p>
 
 ---
