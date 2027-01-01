@@ -132,6 +132,15 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 ---
 
+<h2 align="center">🏊 Competitive Swimming</h2>
+
+<p align="center">
+  Competitive swimmer and <b>Candidate for Master of Sport (CMS)</b> in Russia.<br/>
+  Committed to consistent training, competing, and continuous athletic improvement.
+</p>
+
+---
+
 <h2 align="center">🌐 Find Me Here</h2>
 
 <p align="center">
