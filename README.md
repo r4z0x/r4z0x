@@ -114,7 +114,7 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
   <tr>
     <td align="center" width="460" valign="top">
       Astronaut health monitoring prototype.<br/>
-      Desktop app inspired by space research.<br/>
+      Built for the NASA Space Apps Challenge.<br/>
       Informed by NASA research.
     </td>
     <td align="center" width="460" valign="top">
