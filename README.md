@@ -47,33 +47,6 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 ---
 
-<p align="center"><img src="assets/profile-hackathons.gif" width="100%" alt="Hackathons and Challenges — a trophy and converging team signals"/></p>
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>💡</h3>
-      <b>Innovation</b>
-      <br/>
-      Exploring creative ideas and new technologies.
-  </td>
-  <td align="center" width="33%">
-    <h3>🧠</h3>
-    <b>Problem Solving</b>
-    <br/>
-    Tackling challenges and improving my coding skills.
-  </td>
-  <td align="center" width="33%">
-    <h3>🤝</h3>
-    <b>Teamwork</b>
-    <br/>
-    Learning, collaborating, and building together.
-  </td>
-</tr>
-</table>
-
----
-
 <p align="center"><img src="assets/profile-projects.gif" alt="Animated space rocket carrying the PROJECTS flag" width="100%" /></p>
 
 <div align="center">
@@ -116,6 +89,6 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 <div align="center">
 
-<img width="100%" src="assets/profile-comet-flight-v2.gif" alt="A luminous comet in continuous flight through deep space" />
+<img width="100%" src="assets/profile-snowfall.gif" alt="Soft snowfall on a dark background" />
 
 </div>
