@@ -116,16 +116,6 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 <div align="center">
 
-### 🌠 DREAM BIG. BUILD SMART. STAY DISCIPLINED.
-
-*"Great achievements begin with curiosity, grow through dedication, and become reality through action."*
-
-<br/>
-
-**Always Learning · Always Building · Always Exploring**
-
-<br/>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1E3A8A,100:090979&height=120&section=footer" />
 
 </div>
