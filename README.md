@@ -48,7 +48,7 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 ---
 
-## 💻 Development Tools
+<p align="center"><img src="assets/profile-development-tools.gif" width="100%" alt="Development Tools — animated gears and code branches"/></p>
 
 <div align="center">
 
@@ -63,11 +63,7 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 ---
 
-<h2 align="center">🏆 Hackathons & Challenges</h2>
-
-<p align="center">
-  <i>Turning ideas into solutions through creativity, teamwork, and code.</i>
-</p>
+<p align="center"><img src="assets/profile-hackathons.gif" width="100%" alt="Hackathons and Challenges — a trophy and converging team signals"/></p>
 
 <table>
   <tr>
