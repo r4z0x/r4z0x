@@ -37,27 +37,11 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,java,cs,c&amp;theme=dark" alt="Python, C++, JavaScript, TypeScript, Java, C# and C" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-
-</div>
-
----
-
-<p align="center"><img src="assets/profile-development-tools.gif" width="100%" alt="Development Tools — animated gears and code branches"/></p>
-
-<div align="center">
-
-<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="55" alt="Visual Studio Code" /></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="55" alt="GitHub" /></a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="55" alt="Git" /></a>
-
+<sub>Core: Python &amp; C++ &nbsp; · &nbsp; Exploring other languages</sub>
 
 </div>
 
