@@ -103,6 +103,19 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 ---
 
+<h2 align="center">🚀 Featured Project</h2>
+
+<h3 align="center"><a href="https://github.com/kurma-cmd/Hack-the-cure">VEGAFIT</a></h3>
+
+<p align="center">
+  Plant-based sports nutrition and budget-aware meal planning.<br/>
+  Co-developed for HackTheCure 2026 with <a href="https://github.com/kurma-cmd">Kurmet Meiram</a>.
+</p>
+
+<p align="center"><a href="https://github.com/kurma-cmd/Hack-the-cure">View project</a> &nbsp; • &nbsp; <a href="https://www.youtube.com/watch?v=ZR57tdVeWpI">Watch demo</a></p>
+
+---
+
 <h2 align="center">🌐 Find Me Here</h2>
 
 <p align="center">
