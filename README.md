@@ -123,7 +123,7 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
   &nbsp;&nbsp;&nbsp;
   <a href="https://t.me/r4zgxn"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="45" height="45" alt="Telegram" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://discord.com/users/815524167444463616"><img src="https://cdn.simpleicons.org/discord/5865F2" width="45" height="45" alt="Discord" /></a>
+  <a href="https://discord.com/users/1582381956748935251"><img src="https://cdn.simpleicons.org/discord/5865F2" width="45" height="45" alt="Discord" /></a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:artem.msoft@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="45" height="45" alt="Email" /></a>
 </p>
