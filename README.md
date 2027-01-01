@@ -45,9 +45,18 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 </div>
 
+---
+
 <p align="center">
-  I use programming to explore how technology can solve practical problems in science, health, and everyday life.<br/>
-  Through personal projects and hackathons, I put what I learn into practice and build software that people can actually use.
+  <b>Why I Code</b>
+</p>
+
+<p align="center">
+  I dedicate a significant part of my time to learning programming, studying how software works, and improving my technical skills. I enjoy taking an idea from its first concept to a working product, solving problems along the way and refining the details until everything works as intended.
+</p>
+
+<p align="center">
+  For me, programming is a way to turn curiosity into something practical. Through personal projects and hackathons, I explore how technology can address real challenges in science, health, and everyday life. Each project teaches me something new and brings me closer to becoming the developer I want to be.
 </p>
 
 ---
