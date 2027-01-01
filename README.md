@@ -116,6 +116,6 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:1E3A8A,100:090979&height=120&section=footer" />
+<img width="100%" src="assets/profile-comet-water.gif" alt="Animated comets falling into water, creating ripples and splashes" />
 
 </div>
