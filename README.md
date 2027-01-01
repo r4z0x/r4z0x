@@ -58,9 +58,6 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 &nbsp;&nbsp;&nbsp;
 <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="55" alt="Git" /></a>
 
-<br/><br/>
-
-**Visual Studio Code** &nbsp; • &nbsp; **GitHub** &nbsp; • &nbsp; **Git**
 
 </div>
 
