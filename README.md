@@ -108,8 +108,8 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 <div align="center">
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="460"><a href="https://github.com/r4z0x/ORVEXA"><img src="assets/orvexa-project.svg" width="460" alt="ORVEXA — astronaut health monitoring prototype, NASA Space Apps Challenge 2026"/></a></td>
-    <td align="center" width="460"><a href="https://github.com/kurma-cmd/Hack-the-cure"><img src="assets/vegafit-project.svg" width="460" alt="VEGAFIT — nutrition and budget-aware meal planning, HackTheCure 2026"/></a></td>
+    <td align="center" width="460"><a href="https://github.com/r4z0x/ORVEXA"><img src="assets/orvexa-project-v2.svg" width="460" alt="ORVEXA — astronaut health monitoring prototype, NASA Space Apps Challenge 2026"/></a></td>
+    <td align="center" width="460"><a href="https://github.com/kurma-cmd/Hack-the-cure"><img src="assets/vegafit-project-v2.svg" width="460" alt="VEGAFIT — nutrition and budget-aware meal planning, HackTheCure 2026"/></a></td>
   </tr>
   <tr>
     <td align="center" width="460" valign="top"><a href="https://github.com/r4z0x/ORVEXA">View project</a> &nbsp; • &nbsp; <a href="https://www.spaceappschallenge.org/2026/">Challenge</a><br/>Independent research prototype</td>
