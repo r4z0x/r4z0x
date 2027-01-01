@@ -45,6 +45,11 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 </div>
 
+<p align="center">
+  I use programming to explore how technology can solve practical problems in science, health, and everyday life.<br/>
+  Through personal projects and hackathons, I put what I learn into practice and build software that people can actually use.
+</p>
+
 ---
 
 <p align="center"><img src="assets/profile-projects.gif" alt="Animated space rocket carrying the PROJECTS flag" width="100%" /></p>
