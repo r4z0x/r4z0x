@@ -116,6 +116,6 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 <div align="center">
 
-<img width="100%" src="assets/profile-comet-water.gif" alt="Animated comets falling into water, creating ripples and splashes" />
+<img width="100%" src="assets/profile-comet-flight-v2.gif" alt="A luminous comet in continuous flight through deep space" />
 
 </div>
