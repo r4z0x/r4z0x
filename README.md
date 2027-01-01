@@ -33,7 +33,7 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 
 ---
 
-## ⚙️ Programming Languages
+<p align="center"><img src="assets/profile-programming.gif" width="100%" alt="Programming Languages — animated keyboard typing Python and C++ in a terminal"/></p>
 
 <div align="center">
 
