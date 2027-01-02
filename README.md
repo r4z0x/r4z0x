@@ -88,7 +88,7 @@ My goal is to keep growing as a developer, take on challenging projects, and cre
 <table align="center" width="100%">
   <tr>
     <td align="center" width="460"><a href="https://github.com/r4z0x/ORVEXA"><img
-    src="assets/orvexa-project-v2.svg"
+    src="assets/orvexa-project-v3.svg"
     width="460"
     alt="ORVEXA — astronaut health monitoring prototype, NASA Space Apps Challenge 2026"
   /></a></td>
